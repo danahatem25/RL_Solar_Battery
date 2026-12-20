@@ -1,0 +1,9 @@
+DQN on citylearn_b5: 4 configs x 8 seeds = 32 runs, scored on the VAL split
+[ 1/32] dqn_base           seed=0 val_cost=    61.2  top_action= 54.3%  (2169s)  elapsed 2260s
+[ 2/32] dqn_base           seed=1 val_cost=    63.2  top_action= 28.0%  (2174s)  elapsed 2266s
+[ 3/32] dqn_base           seed=2 val_cost=    64.9  top_action= 22.2%  (2224s)  elapsed 2315s
+[ 4/32] dqn_base           seed=3 val_cost=    67.9  top_action= 45.7%  (2217s)  elapsed 2315s
+[ 5/32] dqn_base           seed=4 val_cost=    59.9  top_action= 29.7%  (2174s)  elapsed 2315s
+[ 6/32] dqn_base           seed=5 val_cost=    66.0  top_action= 22.1%  (2224s)  elapsed 2316s
+[ 7/32] dqn_base           seed=6 val_cost=    57.0  top_action= 17.8%  (2203s)  elapsed 2316s
+[ 8/32] dqn_base           seed=7 val_cost=    64.4  top_action= 41.8%  (2179s)  elapsed 2316s

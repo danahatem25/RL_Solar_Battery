@@ -1,0 +1,9 @@
+agent,cost_EGP_mean,cost_EGP_std,top_action_share_mean,top_action_share_std,actions_used_mean,actions_used_std,unmet_kWh_mean,unmet_kWh_std,soc_violations_mean,soc_violations_std,policy_entropy_mean,policy_entropy_std
+ppo_lr_decay,52.267,2.967,40.567,6.352,5.333,0.577,0.0,0.0,0.0,0.0,1.274,0.127
+ppo_tight_clip,54.9,2.227,47.567,14.214,7.0,1.0,0.0,0.0,0.0,0.0,1.393,0.048
+ppo_base,55.1,3.242,35.667,5.232,6.0,0.0,0.0,0.0,0.0,0.0,1.074,0.047
+ppo_low_ent,55.8,6.102,41.967,2.369,6.0,0.0,0.0,0.0,0.0,0.0,0.78,0.045
+ppo_high_ent,57.633,3.625,38.967,11.677,6.667,1.528,0.0,0.0,0.0,0.0,1.552,0.11
+ppo_wide_net,58.733,3.661,32.5,8.095,8.333,1.155,0.019,0.032,0.0,0.0,1.072,0.108
+ppo_norm_reward,60.067,2.023,36.433,7.858,5.333,1.528,0.0,0.0,0.0,0.0,1.104,0.088
+ppo_big_rollout,61.2,6.139,25.7,4.757,8.667,0.577,0.019,0.032,0.0,0.0,1.3,0.078

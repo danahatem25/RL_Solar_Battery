@@ -1,0 +1,38 @@
+PPO on citylearn_b5: 8 configs x 3 seeds = 24 runs, scored on the VAL split
+[ 1/24] ppo_base           seed=0 val_cost=    58.0  top_action= 30.8%  (3369s)  elapsed 3414s
+[ 2/24] ppo_base           seed=1 val_cost=    51.6  top_action= 35.0%  (3380s)  elapsed 3424s
+[ 3/24] ppo_base           seed=2 val_cost=    55.7  top_action= 41.2%  (3398s)  elapsed 3443s
+[ 4/24] ppo_lr_decay       seed=0 val_cost=    55.4  top_action= 35.9%  (3373s)  elapsed 3443s
+[ 5/24] ppo_lr_decay       seed=1 val_cost=    49.5  top_action= 47.8%  (3379s)  elapsed 3443s
+[ 6/24] ppo_lr_decay       seed=2 val_cost=    51.9  top_action= 38.0%  (3388s)  elapsed 3443s
+[ 7/24] ppo_low_ent        seed=0 val_cost=    62.6  top_action= 40.5%  (3429s)  elapsed 3475s
+[ 8/24] ppo_low_ent        seed=1 val_cost=    50.8  top_action= 40.7%  (3352s)  elapsed 3475s
+[ 9/24] ppo_low_ent        seed=2 val_cost=    54.0  top_action= 44.7%  (3388s)  elapsed 3475s
+[10/24] ppo_high_ent       seed=0 val_cost=    61.8  top_action= 29.2%  (3372s)  elapsed 3475s
+[11/24] ppo_high_ent       seed=1 val_cost=    55.9  top_action= 51.9%  (3395s)  elapsed 3475s
+[12/24] ppo_high_ent       seed=2 val_cost=    55.2  top_action= 35.8%  (3359s)  elapsed 3475s
+[13/24] ppo_big_rollout    seed=0 val_cost=    60.4  top_action= 30.3%  (4878s)  elapsed 4922s
+[14/24] ppo_big_rollout    seed=1 val_cost=    55.5  top_action= 26.0%  (4865s)  elapsed 4922s
+[15/24] ppo_big_rollout    seed=2 val_cost=    67.7  top_action= 20.8%  (4472s)  elapsed 7872s
+[16/24] ppo_tight_clip     seed=0 val_cost=    55.3  top_action= 59.4%  (4031s)  elapsed 7872s
+[17/24] ppo_tight_clip     seed=1 val_cost=    56.9  top_action= 51.5%  (4012s)  elapsed 7872s
+[18/24] ppo_tight_clip     seed=2 val_cost=    52.5  top_action= 31.8%  (4020s)  elapsed 7872s
+[19/24] ppo_wide_net       seed=0 val_cost=    55.7  top_action= 23.4%  (4132s)  elapsed 7872s
+[20/24] ppo_wide_net       seed=1 val_cost=    62.8  top_action= 35.2%  (4126s)  elapsed 7872s
+[21/24] ppo_wide_net       seed=2 val_cost=    57.7  top_action= 38.9%  (4128s)  elapsed 7872s
+[22/24] ppo_norm_reward    seed=0 val_cost=    62.4  top_action= 31.6%  (4142s)  elapsed 7872s
+[23/24] ppo_norm_reward    seed=1 val_cost=    59.0  top_action= 45.5%  (4140s)  elapsed 7872s
+[24/24] ppo_norm_reward    seed=2 val_cost=    58.8  top_action= 32.2%  (4135s)  elapsed 7872s
+
+                 cost_EGP_mean  cost_EGP_std  top_action_share_mean  top_action_share_std  actions_used_mean  actions_used_std  unmet_kWh_mean  unmet_kWh_std  soc_violations_mean  soc_violations_std  policy_entropy_mean  policy_entropy_std
+agent                                                                                                                                                                                                                                          
+ppo_lr_decay            52.267         2.967                 40.567                 6.352              5.333             0.577           0.000          0.000                  0.0                 0.0                1.274               0.127
+ppo_tight_clip          54.900         2.227                 47.567                14.214              7.000             1.000           0.000          0.000                  0.0                 0.0                1.393               0.048
+ppo_base                55.100         3.242                 35.667                 5.232              6.000             0.000           0.000          0.000                  0.0                 0.0                1.074               0.047
+ppo_low_ent             55.800         6.102                 41.967                 2.369              6.000             0.000           0.000          0.000                  0.0                 0.0                0.780               0.045
+ppo_high_ent            57.633         3.625                 38.967                11.677              6.667             1.528           0.000          0.000                  0.0                 0.0                1.552               0.110
+ppo_wide_net            58.733         3.661                 32.500                 8.095              8.333             1.155           0.019          0.032                  0.0                 0.0                1.072               0.108
+ppo_norm_reward         60.067         2.023                 36.433                 7.858              5.333             1.528           0.000          0.000                  0.0                 0.0                1.104               0.088
+ppo_big_rollout         61.200         6.139                 25.700                 4.757              8.667             0.577           0.019          0.032                  0.0                 0.0                1.300               0.078
+
+wrote D:\Zewail\Year 4\RL\RL_Course_Project\results\tuning

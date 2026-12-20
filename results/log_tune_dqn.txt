@@ -1,0 +1,34 @@
+DQN on citylearn_b5: 7 configs x 3 seeds = 21 runs, scored on the VAL split
+[ 1/21] dqn_base           seed=0 val_cost=    61.2  top_action= 54.3%  (1672s)  elapsed 1736s
+[ 2/21] dqn_base           seed=1 val_cost=    63.2  top_action= 28.0%  (1697s)  elapsed 1761s
+[ 3/21] dqn_base           seed=2 val_cost=    64.9  top_action= 22.2%  (1730s)  elapsed 1794s
+[ 4/21] dqn_slow_lr        seed=0 val_cost=    61.7  top_action= 30.3%  (1702s)  elapsed 1794s
+[ 5/21] dqn_slow_lr        seed=1 val_cost=    68.5  top_action= 29.5%  (1668s)  elapsed 1794s
+[ 6/21] dqn_slow_lr        seed=2 val_cost=    58.6  top_action= 32.4%  (1685s)  elapsed 1794s
+[ 7/21] dqn_slow_target    seed=0 val_cost=    61.3  top_action= 23.0%  (1712s)  elapsed 1794s
+[ 8/21] dqn_slow_target    seed=1 val_cost=    64.5  top_action= 26.7%  (1708s)  elapsed 1794s
+[ 9/21] dqn_slow_target    seed=2 val_cost=    60.5  top_action= 29.7%  (1732s)  elapsed 1796s
+[10/21] dqn_long_explore   seed=0 val_cost=    59.3  top_action= 37.3%  (1701s)  elapsed 1796s
+[11/21] dqn_long_explore   seed=1 val_cost=    65.4  top_action= 23.6%  (1659s)  elapsed 1796s
+[12/21] dqn_long_explore   seed=2 val_cost=    77.1  top_action= 26.4%  (1682s)  elapsed 1796s
+[13/21] dqn_wide_net       seed=0 val_cost=    64.5  top_action= 22.3%  (2693s)  elapsed 2756s
+[14/21] dqn_wide_net       seed=1 val_cost=    58.0  top_action= 24.4%  (2649s)  elapsed 2756s
+[15/21] dqn_wide_net       seed=2 val_cost=    60.6  top_action= 32.3%  (1636s)  elapsed 3358s
+[16/21] dqn_double         seed=0 val_cost=    72.3  top_action= 27.8%  (1285s)  elapsed 3358s
+[17/21] dqn_double         seed=1 val_cost=    67.2  top_action= 27.8%  (1281s)  elapsed 3358s
+[18/21] dqn_double         seed=2 val_cost=    66.6  top_action= 35.1%  (1288s)  elapsed 3358s
+[19/21] dqn_double_slow    seed=0 val_cost=    77.4  top_action= 24.8%  (1263s)  elapsed 3358s
+[20/21] dqn_double_slow    seed=1 val_cost=    60.5  top_action= 24.7%  (1256s)  elapsed 3358s
+[21/21] dqn_double_slow    seed=2 val_cost=    75.7  top_action= 28.2%  (1260s)  elapsed 3358s
+
+                  cost_EGP_mean  cost_EGP_std  top_action_share_mean  top_action_share_std  actions_used_mean  actions_used_std  unmet_kWh_mean  unmet_kWh_std  soc_violations_mean  soc_violations_std  q_gap_mean_mean  q_gap_mean_std  q_spread_mean_mean  q_spread_mean_std
+agent                                                                                                                                                                                                                                                                          
+dqn_wide_net             61.033         3.272                 26.333                 5.273             10.333             0.577           0.082          0.143                  0.0                 0.0            0.041           0.004               2.532              0.145
+dqn_slow_target          62.100         2.117                 26.467                 3.356              9.667             0.577           0.247          0.247                  0.0                 0.0            0.035           0.006               2.491              0.322
+dqn_slow_lr              62.933         5.064                 30.733                 1.498              9.333             1.528           0.000          0.000                  0.0                 0.0            0.048           0.007               2.218              0.260
+dqn_base                 63.100         1.852                 34.833                17.106              9.667             0.577           0.000          0.000                  0.0                 0.0            0.039           0.006               2.558              0.299
+dqn_long_explore         67.267         9.046                 29.100                 7.238              9.333             1.528           0.331          0.573                  0.0                 0.0            0.035           0.001               2.148              0.767
+dqn_double               68.700         3.132                 30.233                 4.215              9.667             0.577           0.082          0.143                  0.0                 0.0            0.037           0.004               1.638              0.403
+dqn_double_slow          71.200         9.305                 25.900                 1.992              9.667             0.577           0.165          0.285                  0.0                 0.0            0.048           0.010               1.751              0.440
+
+wrote D:\Zewail\Year 4\RL\RL_Course_Project\results\tuning

@@ -1,0 +1,64 @@
+dataset=citylearn_district  seeds=[0, 1, 2, 3, 4]  timesteps=200,000
+baselines and oracle first (no training needed)...
+  best baseline 1591.3 | oracle 1396.9
+30 training jobs on 14 workers
+
+[ 1/30] DQN_full          seed=0 cost=  1729.9  (1429s)  elapsed 1523s
+[ 2/30] DQN_full          seed=1 cost=  1826.1  (1399s)  elapsed 1523s
+[ 3/30] DQN_full          seed=2 cost=  1683.5  (1414s)  elapsed 1523s
+[ 4/30] DQN_full          seed=3 cost=  1709.2  (1443s)  elapsed 1537s
+[ 5/30] DQN_full          seed=4 cost=  1574.0  (1401s)  elapsed 1537s
+[ 6/30] PPO_full          seed=0 cost=  1581.4  (2869s)  elapsed 2972s
+[ 7/30] PPO_full          seed=1 cost=  1591.7  (2811s)  elapsed 2972s
+[ 8/30] PPO_full          seed=2 cost=  1678.7  (2857s)  elapsed 2972s
+[ 9/30] PPO_full          seed=3 cost=  1595.9  (2814s)  elapsed 2972s
+[10/30] PPO_full          seed=4 cost=  1481.8  (2842s)  elapsed 2972s
+[11/30] DQN_no_forecast   seed=0 cost=  1757.0  (1359s)  elapsed 2972s
+[12/30] DQN_no_forecast   seed=1 cost=  1807.9  (1380s)  elapsed 2972s
+[13/30] DQN_no_forecast   seed=2 cost=  1849.6  (1264s)  elapsed 2972s
+[14/30] DQN_no_forecast   seed=3 cost=  1704.4  (1385s)  elapsed 2972s
+[15/30] DQN_no_forecast   seed=4 cost=  1867.3  (2133s)  elapsed 3497s
+[16/30] DQN_no_load_forecast seed=0 cost=  1690.5  (2068s)  elapsed 3528s
+[17/30] DQN_no_load_forecast seed=1 cost=  1603.0  (2044s)  elapsed 3528s
+[18/30] DQN_no_load_forecast seed=2 cost=  1624.3  (2043s)  elapsed 3528s
+[19/30] DQN_no_load_forecast seed=3 cost=  1600.9  (2021s)  elapsed 3528s
+[20/30] DQN_no_load_forecast seed=4 cost=  1844.2  (2033s)  elapsed 3534s
+[21/30] DQN_no_weather    seed=0 cost=  1951.5  (2017s)  elapsed 3534s
+[22/30] DQN_no_weather    seed=1 cost=  1882.0  (1994s)  elapsed 3534s
+[23/30] DQN_no_weather    seed=2 cost=  1860.1  (1988s)  elapsed 3534s
+[24/30] DQN_no_weather    seed=3 cost=  1641.9  (968s)  elapsed 3891s
+[25/30] DQN_no_weather    seed=4 cost=  1602.4  (984s)  elapsed 3909s
+[26/30] DQN_no_safety     seed=0 cost=  1562.1  (953s)  elapsed 3909s
+[27/30] DQN_no_safety     seed=1 cost=  1591.1  (953s)  elapsed 3918s
+[28/30] DQN_no_safety     seed=2 cost=  1553.6  (946s)  elapsed 3925s
+[29/30] DQN_no_safety     seed=3 cost=  1615.1  (707s)  elapsed 4207s
+[30/30] DQN_no_safety     seed=4 cost=  1854.0  (696s)  elapsed 4219s
+
+               agent  cost_mean   cost_std  unmet  viol  n_seeds  savings_vs_best_baseline_%  optimality_gap_%
+           Oracle_LP    1396.90        NaN 0.0000     0      NaN                        12.2               0.0
+            PPO_full    1585.90  70.004536 0.0000     0      5.0                         0.3              13.5
+           B1_greedy    1591.30        NaN 0.0000     0      NaN                         0.0              13.9
+       DQN_no_safety    1635.18 124.724124 1.4970     0      5.0                        -2.8              17.1
+DQN_no_load_forecast    1672.58 102.573033 0.2544     0      5.0                        -5.1              19.7
+            DQN_full    1704.54  90.726308 1.5844     0      5.0                        -7.1              22.0
+      DQN_no_weather    1787.58 155.369196 0.7466     0      5.0                       -12.3              28.0
+     DQN_no_forecast    1797.24  67.086012 0.1464     0      5.0                       -12.9              28.7
+              B2_tou    2656.90        NaN 0.0000     0      NaN                       -67.0              90.2
+       B0_no_battery    2810.80        NaN 0.0000     0      NaN                       -76.6             101.2
+         B3_tou_safe    3091.00        NaN 0.0000     0      NaN                       -94.2             121.3
+
+robustness scenarios...
+scenario              cloudy  normal  price_spike
+agent                                            
+B0_no_battery         4681.2  2810.8       5245.6
+B1_greedy             4093.6  1591.3       3093.7
+B2_tou                4368.2  2656.9       4945.1
+B3_tou_safe           4983.9  3091.0       4573.9
+DQN_full              3771.8  1704.5       3875.2
+DQN_no_forecast       3850.0  1797.2       3536.9
+DQN_no_load_forecast  3756.6  1672.6       3704.7
+DQN_no_safety         3746.2  1635.2       3562.2
+DQN_no_weather        3847.5  1787.6       3812.4
+PPO_full              3675.3  1585.9       3642.5
+
+wrote D:\Zewail\Year 4\RL\RL_Course_Project\results\citylearn_district

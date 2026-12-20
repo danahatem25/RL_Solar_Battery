@@ -1,0 +1,16 @@
+{
+  "buildings": [
+    5
+  ],
+  "PV_KWP": 5.81,
+  "CAP_KWH": 6.32,
+  "P_MAX": 4.94,
+  "SOC_MIN_FRAC": 0.1,
+  "ETA_CH": 0.95,
+  "ETA_DIS": 0.95,
+  "GRID_IMPORT_CAP": 3.95,
+  "GRID_EXPORT_CAP": 3.95,
+  "annual_load_kwh": 8807.6,
+  "annual_pv_kwh": 8807.6,
+  "peak_load_kw": 4.94
+}

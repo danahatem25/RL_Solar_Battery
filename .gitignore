@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Work that was done and then dropped: kept locally as a safety net, not part
+# of the project. See the last section of PLAN.md.
+archive_dropped_work.zip
+
+# The instructor's own assignment document -- ours to read, not ours to publish.
+project-submission.pdf
+
+# Scratch
+runs/
+nohup.out
+
+# Quick test runs: `python code/train.py --tag smoke` writes here
+results/*_smoke/
+results/*_test/

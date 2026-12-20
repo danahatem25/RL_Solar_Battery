@@ -1,0 +1,8 @@
+agent,cost_EGP_mean,cost_EGP_std,top_action_share_mean,top_action_share_std,actions_used_mean,actions_used_std,unmet_kWh_mean,unmet_kWh_std,soc_violations_mean,soc_violations_std,q_gap_mean_mean,q_gap_mean_std,q_spread_mean_mean,q_spread_mean_std
+dqn_wide_net,61.033,3.272,26.333,5.273,10.333,0.577,0.082,0.143,0.0,0.0,0.041,0.004,2.532,0.145
+dqn_slow_target,62.1,2.117,26.467,3.356,9.667,0.577,0.247,0.247,0.0,0.0,0.035,0.006,2.491,0.322
+dqn_slow_lr,62.933,5.064,30.733,1.498,9.333,1.528,0.0,0.0,0.0,0.0,0.048,0.007,2.218,0.26
+dqn_base,63.1,1.852,34.833,17.106,9.667,0.577,0.0,0.0,0.0,0.0,0.039,0.006,2.558,0.299
+dqn_long_explore,67.267,9.046,29.1,7.238,9.333,1.528,0.331,0.573,0.0,0.0,0.035,0.001,2.148,0.767
+dqn_double,68.7,3.132,30.233,4.215,9.667,0.577,0.082,0.143,0.0,0.0,0.037,0.004,1.638,0.403
+dqn_double_slow,71.2,9.305,25.9,1.992,9.667,0.577,0.165,0.285,0.0,0.0,0.048,0.01,1.751,0.44
