@@ -32,6 +32,8 @@ COPY prepared_data/ /app/prepared_data/
 COPY results/all_17_buildings/models/ /app/results/all_17_buildings/models/
 COPY results/all_17_buildings/final_table.csv /app/results/all_17_buildings/final_table.csv
 COPY evaluate_submission.py /app/evaluate_submission.py
+COPY dashboard.html /app/dashboard.html
+COPY container_entrypoint.py /app/container_entrypoint.py
 COPY README.md PLAN.md /app/
 
 RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin runner \
@@ -40,4 +42,6 @@ RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin runner \
 
 USER runner
 
-ENTRYPOINT ["python", "/app/evaluate_submission.py"]
+EXPOSE 8000
+
+ENTRYPOINT ["python", "/app/container_entrypoint.py"]
