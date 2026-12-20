@@ -86,3 +86,61 @@ model = load_agent("results/one_building/models/PPO_full_seed1.zip", env)
 
 Library versions in `requirements.txt` are pinned and every run takes a seed, so
 the numbers above reproduce.
+
+
+
+## Docker Submission — RL Solar Battery
+
+### Image
+
+Docker Hub: https://hub.docker.com/r/nour1512/dsai402-2627-solar-battery
+
+Image:
+`nour1512/dsai402-2627-solar-battery:final`
+
+### 1. Run the saved-model evaluation (default)
+
+```bash
+docker pull nour1512/dsai402-2627-solar-battery:final
+
+docker run --rm nour1512/dsai402-2627-solar-battery:final
+```
+
+This command evaluates the saved agents on the held-out test dataset.
+It does not perform training and runs on CPU only.
+
+The evaluation covers six agents across five seeds (30 evaluations).
+It prints the per-run results and the mean results.
+
+The evaluation writes:
+- `/out/evaluation_results.csv`
+- `/out/evaluation_summary.csv`
+
+### 2. Run the interactive dashboard (optional)
+
+```bash
+docker run --rm -p 8000:8000 nour1512/dsai402-2627-solar-battery:final dashboard
+```
+
+Then open:
+
+http://localhost:8000
+
+The dashboard is a static interactive frontend displaying its included data.
+It does not trigger new model training or inference.
+
+### Requirements
+
+- Docker
+- Linux AMD64-compatible Docker environment
+- CPU only; no GPU required
+- Internet connection for the initial image pull
+
+### Evaluation details
+
+- Dataset: `all_17_buildings`
+- Evaluation split: held-out test data
+- Agents: DQN_full, DQN_no_forecast, DQN_no_load_forecast,
+  DQN_no_safety, DQN_no_weather, PPO_full
+- Seeds: 0–4
+- Training during evaluation: none
